@@ -1,5 +1,5 @@
 {
-  "pc": "2.02",
-  "android": "2.02",
-  "notes": "2.02: QSL test button + card preview, Mark NOT sent, Test LoTW, orange main buttons, and sent marks kept in your files."
+  "pc": "2.5",
+  "android": "2.5",
+  "notes": "2.5: Send log to..., Log book + map, PC/tablet sync, Scan, offline callbook, WRL, Don't send QSLs. On Android 2.01 or older, read the notes first."
 }
